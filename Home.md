@@ -1,1 +1,1 @@
-Welcome to the ThetaFTP wiki!
+Welcome to the ThetaDrive wiki! 
