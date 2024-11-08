@@ -50,9 +50,84 @@ To create a Firebase database firstly, go to [Firebase](https://firebase.google.
 
 ![Eva_Capture179515451](https://github.com/user-attachments/assets/cba96eb0-2925-4ec8-985d-b336a08d18c8)
 
+![Eva_Capture201208055](https://github.com/user-attachments/assets/d59ee5ef-00b2-4681-993d-a48bdf092a0a)
+
+Afterwards, create a project, and add a real-time database.
 
 
+![Eva_Capture583503170](https://github.com/user-attachments/assets/f32ded8f-f677-4e7a-9889-70dff033c754)
 
+
+![Eva_Capture1608625053](https://github.com/user-attachments/assets/de0841cd-cdf6-4434-bd1f-8944b9cdbe53)
+
+![Eva_Capture1805680368](https://github.com/user-attachments/assets/d757407a-09c5-4d0e-a5d9-7f22c92641f6)
+
+![Eva_Capture1135152372](https://github.com/user-attachments/assets/246b76ab-68b1-4b83-8d83-16324412c40e)
+
+![Eva_Capture477333791](https://github.com/user-attachments/assets/e12767e2-ce1b-46bf-85c8-447d8e15bd8d)
+
+![Eva_Capture213129208](https://github.com/user-attachments/assets/16e9569d-7ec0-4ebd-91d5-8de2a68582fb)
+
+![Eva_Capture2058375405](https://github.com/user-attachments/assets/abca6667-1c56-44d7-a310-077df97109ff)
+
+<br/>
+
+Afterwards, go to the **firebase_database_rules** file and copy the firebase database rules, or copy the firebase database rules below, within the rules section of the Firebase database, and publish them.
+
+```
+{
+  "rules": {
+    ".read": "false",
+    ".write": "false",
+    "Credentials": {
+      ".indexOn": [ "email", "password" ]
+    },
+    "Accounts_Waiting_For_Approval": {
+      ".indexOn": [ "email", "expiry_date", "key" ]
+    },
+    "Log_In_Sessions": {
+      ".indexOn": [ "email", "expiry_date", "key" ]
+    },
+    "Log_In_Sessions_Waiting_For_Approval": {
+      ".indexOn": [ "code", "expiry_date", "key" ]
+    },
+    "Accounts_Waiting_For_Deletion": {
+      ".indexOn": [ "email", "expiry_date", "key" ]
+    },
+    "Accounts_Waiting_For_Password_Change": {
+      ".indexOn": [ "email", "expiry_date", "key" ]
+    }
+  }
+}
+
+```
+
+![Eva_Capture1369751380](https://github.com/user-attachments/assets/4d6edf44-7a7f-4c44-9fd1-3ef2f10ca1bc)
+
+<br/>
+
+Afterwards, go to the project settings and select &nbsp; ![image](https://github.com/user-attachments/assets/2ae3583a-d722-4050-b11c-27db0f163593)&nbsp;  to create a web app.
+
+<br/>
+
+![image](https://github.com/user-attachments/assets/dafb74ae-05cc-4831-bfeb-cddc1a1a1ad9)
+
+<br/>
+
+![Eva_Capture817862145](https://github.com/user-attachments/assets/57ab11d0-7406-4a28-901b-b2b2f485938e)
+
+![Eva_Capture1981866421](https://github.com/user-attachments/assets/b2ee46aa-c468-49ee-9c5a-724219433dd7)
+
+![Eva_Capture255429242](https://github.com/user-attachments/assets/b13cfeaa-4f64-4176-acc7-c42f4a29f131)
+
+![Eva_Capture1926040381](https://github.com/user-attachments/assets/b9476bf1-b32c-4636-bdb4-3c8ba252d831)
+
+Afterwards, copy the **authDomain**, **databaseURL**, and **apiKey** fields within the Firebase configuration file into the server application's configuration file, within their respective fields.
+
+![Eva_Capture353638502](https://github.com/user-attachments/assets/4c1c3d24-4360-402d-bab2-cec07822e217)
+
+
+![Firebase config](https://github.com/user-attachments/assets/a32dcec1-b614-4323-bdc8-fdf9d5dc753a)
 
 
 
