@@ -129,7 +129,13 @@ Afterwards, copy the **authDomain**, **databaseURL**, and **apiKey** fields with
 
 ![Firebase config](https://github.com/user-attachments/assets/a32dcec1-b614-4323-bdc8-fdf9d5dc753a)
 
+Afterwards, go to the project settings, select **Service accounts**, and then select **Database secrets**. Copy the database secrets, within the server application's configuration file, within the **firebase_admin_token** field.
 
+![Eva_Capture1004174338](https://github.com/user-attachments/assets/949d7220-61d4-4b14-9084-3cc2440e579a)
+
+![Eva_Capture1034070822](https://github.com/user-attachments/assets/220337e9-36d2-49ce-85e3-2271f56868af)
+
+![Database secrets](https://github.com/user-attachments/assets/6f4bbc04-c9e5-4633-b2bf-30438c3e983c)
 
 
 
