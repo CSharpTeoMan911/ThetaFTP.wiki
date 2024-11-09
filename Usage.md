@@ -42,6 +42,8 @@ The application is using databases as a mean to store, retrieve, and manipulate 
 
 ![Use firebase](https://github.com/user-attachments/assets/f70e8889-e524-474f-a4d0-2440a8895926)
 
+<br/>
+<br/>
 
 #### Firebase database configuration
 
@@ -51,6 +53,9 @@ To create a Firebase database firstly, go to [Firebase](https://firebase.google.
 ![Eva_Capture179515451](https://github.com/user-attachments/assets/cba96eb0-2925-4ec8-985d-b336a08d18c8)
 
 ![Eva_Capture201208055](https://github.com/user-attachments/assets/d59ee5ef-00b2-4681-993d-a48bdf092a0a)
+
+<br/>
+<br/>
 
 Afterwards, create a project, and add a real-time database.
 
@@ -70,6 +75,7 @@ Afterwards, create a project, and add a real-time database.
 
 ![Eva_Capture2058375405](https://github.com/user-attachments/assets/abca6667-1c56-44d7-a310-077df97109ff)
 
+<br/>
 <br/>
 
 Afterwards, go to the **firebase_database_rules** file and copy the firebase database rules, or copy the firebase database rules below, within the rules section of the Firebase database, and publish them.
@@ -105,6 +111,7 @@ Afterwards, go to the **firebase_database_rules** file and copy the firebase dat
 ![Eva_Capture1369751380](https://github.com/user-attachments/assets/4d6edf44-7a7f-4c44-9fd1-3ef2f10ca1bc)
 
 <br/>
+<br/>
 
 Afterwards, go to the project settings and select &nbsp; ![image](https://github.com/user-attachments/assets/2ae3583a-d722-4050-b11c-27db0f163593)&nbsp;  to create a web app.
 
@@ -122,12 +129,18 @@ Afterwards, go to the project settings and select &nbsp; ![image](https://github
 
 ![Eva_Capture1926040381](https://github.com/user-attachments/assets/b9476bf1-b32c-4636-bdb4-3c8ba252d831)
 
+<br/>
+<br/>
+
 Afterwards, copy the **authDomain**, **databaseURL**, and **apiKey** fields within the Firebase configuration file into the server application's configuration file, within their respective fields.
 
 ![Eva_Capture353638502](https://github.com/user-attachments/assets/4c1c3d24-4360-402d-bab2-cec07822e217)
 
 
 ![Firebase config](https://github.com/user-attachments/assets/a32dcec1-b614-4323-bdc8-fdf9d5dc753a)
+
+<br/>
+<br/>
 
 Afterwards, go to the project settings, select **Service accounts**, and then select **Database secrets**. Copy the database secrets, within the server application's configuration file, within the **firebase_admin_token** field.
 
@@ -157,6 +170,7 @@ Afterwards, log into MySQL command line using either the command ```mysql -u YOU
 
 ![MySQL IP address config](https://github.com/user-attachments/assets/db6ede4f-459c-4947-81d2-ae7cb5d64b7b)
 
+<br/>
 <br/>
 
 Afterwards, import the application's database file, which is located into the app's directory into MySQL by typing the command: <br/> ```mysql -u [YOUR_USER_ID] -p -e 'CREATE DATABASE ThetaFTP;USE ThetaFTP;SOURCE [PATH_TO_DATABASE_FILE];'```
