@@ -182,7 +182,7 @@ Then, enter into the configuration file the database name, which in this case is
 
 ### Two step authentication configurations
 
-To enable two step authentication in the app set the field **two_step_auth** to **true**. The application has this field set by default to false. When the app has the two step authentication turned off, the application will complete all the authentication procedures, without sending any codes to the user's email address, thus decreasing the overall security of the application. Once this feature is turned on, the SMTP email address, server address, and email's password must be inserted into the configuration file. In this example, the Gmail SMTP server will be used. To set it up, firstly go to your desired Google account, and search for the **App passowrds** option. If you cannot find it, you must set up **2 step authentication** for your Google account. After the **App passowrds** option is selected, add an app and copy the generated app password into the configuration file, along with the email address of the Google account. You must also set the port number of the SMTP server and the SMTP server's address. The Google's SMTP address is **smtp.gmail.com**, and the port number is **587**, for TLS encrypted operations. For this, **do not** set **smtp_use_ssl** to **true**, because, on the **587** port it will carry out **TLS** operations.
+To enable two step authentication in the app set the field **two_step_auth** to **true**. The application has this field set by default to false. When the app has the two step authentication turned off, the application will complete all the authentication procedures, without sending any codes to the user's email address, thus decreasing the overall security of the application. Once this feature is turned on, the **SMTP** email address, server address, and email's password must be inserted into the configuration file. In this example, the **Gmail** **SMTP** server will be used. To set it up, firstly go to your desired **Google** account, and search for the **App passowrds** option. If you cannot find it, you must set up **2 step authentication** for your **Google** account. After the **App passowrds** option is selected, add an app and copy the generated app password into the configuration file, along with the email address of the **Google** account. You must also set the port number of the **SMTP** server and the **SMTP** server's address. The Google's **SMTP** address is **smtp.gmail.com**, and the port number is **587**, for TLS encrypted operations. For this, **do not** set **smtp_use_ssl** to **true**, because, on the **587** port it will carry out **TLS** operations.
 
 ![Eva_Capture580731166](https://github.com/user-attachments/assets/ffd24168-3efc-4121-9241-e261ce7cbdea)
 
@@ -193,6 +193,24 @@ To enable two step authentication in the app set the field **two_step_auth** to 
 ![Eva_Capture724353512](https://github.com/user-attachments/assets/4a8280e9-507f-45ba-8e63-0d1dde437aae)
 
 ![SMTP setup](https://github.com/user-attachments/assets/f9bfc200-0c44-4d52-a57e-f50f9b1a8a90)
+
+<br/>
+<br/>
+
+### Connection encryption configurations
+
+To encrypt the connection between clients and server the app uses SSL certificates for connection encryption. To enable this feature set the fields, **validate_ssl_certificates** and **use_custom_ssl_certificate** to **true**. If you have configured your PC/server IP address with a DNS server set the **ensure_host_name_and_certificate_domain_name_match** field to **true**. If you have a certified SSL certificate, enter the path to the certificate and its password within the **custom_server_certificate_path** and **custom_server_certificate_password** fields. If you do not have a SSL certificate, generate one by using the server application and set **custom_server_certificate_path** as the path to the self-signed certificate. To generate a self-signed certificate modify the **certificate_generation** file. After the domain name, file name, certificate password, and all the other parameters are set, set the field **generate_certificate** to **true**. This will make the app generate a self signed certificate and add it to the PC/server trusted root certificate store.
+
+<br/>
+<br/>
+
+![Certificate generation](https://github.com/user-attachments/assets/27fe4808-f689-4404-9085-bc5fb97a0af0)
+
+![Gen message](https://github.com/user-attachments/assets/f1cc4f42-7b0c-49d1-ace9-0762be65cef1)
+
+
+
+
 
 
 
