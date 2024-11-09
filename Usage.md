@@ -137,7 +137,31 @@ Afterwards, go to the project settings, select **Service accounts**, and then se
 
 ![Database secrets](https://github.com/user-attachments/assets/6f4bbc04-c9e5-4633-b2bf-30438c3e983c)
 
+<br/>
+<br/>
 
+#### MySQL database configuration
+
+To configure **MySQL**, firstly install **MySQL**, either on [Linux](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-20-04) or [Windows](https://www.youtube.com/watch?v=YSOY_NyOg40). To install MySQL on Linux simply type the command ```sudo apt-get install mysql-server```, then enter the command ```sudo systemctl start mysql.service``` to start the MySQL server. Afterwards, either use your MySQL root account credentials, or create a new user account and use those credentials to be used by the server application. Within the configuration file, insert your MySQL username into the **mysql_user_id** field, and your MySQL password into the **mysql_user_password** field.
+
+![MySQL user config](https://github.com/user-attachments/assets/b4e076a1-c6a3-4333-9e1b-22c441a253cb)
+
+<br/>
+<br/>
+
+Afterwards, log into MySQL command line using either the command ```mysql -u YOUR_USER_ID -p``` or either the command ```PATH_TO_MYSQL/mysql -u YOUR_USER_ID -p```. Then enter the command status, and copy the IP address and port number into the configuration file.
+
+![Eva_Capture1218916785](https://github.com/user-attachments/assets/f346ce9c-128b-44a3-b0d0-7297974f8312)
+
+![Eva_Capture346613550](https://github.com/user-attachments/assets/62c740f8-887b-4af6-a958-23fea6b6a43a)
+
+![MySQL IP address config](https://github.com/user-attachments/assets/db6ede4f-459c-4947-81d2-ae7cb5d64b7b)
+
+<br/>
+
+Afterwards, import the application's database file, which is located into the app's directory into MySQL by typing the command: <br/> ```mysql -u [YOUR_USER_ID] -p -e 'CREATE DATABASE ThetaFTP;USE ThetaFTP;SOURCE [PATH_TO_DATABASE_FILE];'```
+<br/>
+Then, enter into the configuration file the database name, which in this case is ```ThetaFTP``` into the field **mysql_database**.
 
 
 
