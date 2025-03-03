@@ -1,3 +1,7 @@
+
+![MySQL Logo](https://github.com/user-attachments/assets/3877274e-f334-4b85-a4f9-d6b8355795a3)
+
+
 # Download MySQL
 
 ## Windows
