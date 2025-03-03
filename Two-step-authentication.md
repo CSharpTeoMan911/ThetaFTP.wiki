@@ -21,6 +21,8 @@ You must create an application that is linked to your Google account and save th
 
 # Configure the server configuration file (server_settings.json)
 
+The configurations are loaded into the application at start-up. Any configuration updated or inserted into the configuration file require the application to be restarted to be processed by the application.
+
 ## Enable two-step authentication
 
 The server comes pre-configured not to use two-step authentication by default. To enable/disable two-step authentication, modify the field below.
