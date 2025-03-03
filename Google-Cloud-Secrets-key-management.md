@@ -44,5 +44,88 @@ Afterwards, go in the API section and enable the **Google Secrets API**
 ![Eva_Capture1575661100](https://github.com/user-attachments/assets/80071a1e-caf2-4776-8a81-21fe8e0eb3f7)
 ![Eva_Capture1943723715](https://github.com/user-attachments/assets/9f219699-4e70-46c8-9f37-e774fb9045ec)
 
-# 
+# Configure the server configuration file (server_settings.json)
+
+The configurations are loaded into the application at start-up. Any configuration updated or inserted into the configuration file requires the application to be restarted to be processed by the application.
+
+## Setting up Google Secrets manager OAuth
+
+In order for the server application to connect and extract values from the **Google Secret** manager API, the authentication must be set up with OAuth and the default application must be selected.
+
+### Download Google Cloud Console
+
+#### Linux
+
+```
+# Update the apt repository packages
+sudo apt update
+
+# Install HTTPS, SSL, and API request packages
+sudo apt-get install apt-transport-https ca-certificates gnupg curl
+
+# Install the Google Cloud console public key
+curl https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo gpg --dearmor -o /usr/share/keyrings/cloud.google.gpg
+
+# Unpack the Google Cloud public key console archive, add it to the environment variables, and install its distribution
+echo "deb [signed-by=/usr/share/keyrings/cloud.google.gpg] https://packages.cloud.google.com/apt cloud-sdk main" | sudo tee -a /etc/apt/sources.list.d/google-cloud-sdk.list
+
+# Install the Google Cloud console CLI
+sudo apt-get update && sudo apt-get install google-cloud-cli
+```
+
+#### Windows
+
+```
+# Install the Google Cloud CLI installer
+(New-Object Net.WebClient).DownloadFile("https://dl.google.com/dl/cloudsdk/channels/rapid/GoogleCloudSDKInstaller.exe", "$env:Temp\GoogleCloudSDKInstaller.exe")
+
+& $env:Temp\GoogleCloudSDKInstaller.exe
+    
+```
+
+After the download is completed, run the CLI installer to install the **Google Cloud CLI** on your system.
+
+### Setting up authentication with OAuth
+
+
+```
+# Initialise the Google Cloud Console
+gcloud init
+
+gcloud auth application-default login
+```
+
+Initialise the application and set up the credentials to be used by the Google Secret Manager default configuration for the server application to be able to extract secrets with the **Google Secrets** manager API.
+
+
+
+## Enabling the Google Secrets manager
+
+By enabling the Google Secrets manager in the server's configuration file all the passwords and keys will be extracted from the **Google Secret** manager API, and all the passwords and keys (if any) stored in the configuration file will be ignored. To enable/disable secure secret management modify the field shown bellow in the server configuration file accordingly.
+
+```
+ "use_google_secrets": false,
+...
+```
+
+## Setting up the AES encryption key Google Secret 
+
+## Setting up the server salt Google Secret 
+
+## Setting up the Firebase admin token Google Secret 
+
+## Setting up the MySQL password Google Secret 
+
+## Setting up the SMTP password Google Secret
+
+## Setting up the custom server certificate password Google Secret
+
+
+
+
+
+
+
+
+
 
