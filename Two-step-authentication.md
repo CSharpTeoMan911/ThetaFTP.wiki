@@ -21,6 +21,16 @@ You must create an application that is linked to your Google account and save th
 
 # Configure the server configuration file (server_settings.json)
 
+## Enable two-step authentication
+
+The server comes pre-configured not to use two-step authentication by default. To enable/disable two-step authentication, modify the field below.
+
+```
+...
+  "twoStepAuth": false,
+...
+```
+
 ## Configure the email used by the SMTP service
 
 To configure the email address used by the server for SMTP, modify the field below in the configuration file.
