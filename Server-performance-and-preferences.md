@@ -1,4 +1,4 @@
-# Enable or disable local storage encryption
+## Enable or disable local storage encryption
 
 To enable/disable the function which allows the server to encrypt sensitive information that will be stored in the user's browser such as session keys, modify the field below accordingly within the server configuration file.
 
@@ -6,10 +6,9 @@ To enable/disable the function which allows the server to encrypt sensitive info
   "use_secure_local_storage": true,
 ```
 
+## Set a custom server IP address and port number
 
-# Set a custom server IP address and port number (server_settings.json)
-
-## Allow the server application to use custom IP address and port numbers
+### Allow the server application to use custom IP address and port numbers
 
 To enable/disable the usage of custom IP addresses and port numbers modify the field below accordingly within the server configuration file.
 
@@ -17,7 +16,7 @@ To enable/disable the usage of custom IP addresses and port numbers modify the f
   "use_custom_ip_kestrel_config": false,
 ```
 
-## Set custom IP addresses and port numbers
+### Set custom IP addresses and port numbers
 
 To set up custom IP addresses and port numbers modify the fields below accordingly within the server configuration file.
 
