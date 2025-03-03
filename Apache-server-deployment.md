@@ -48,10 +48,23 @@ During the certificate generation you will be prompted to set multiple values. T
 
 ## Formatting the domain name SSL certificates
 
-Once your namespace provider generated and installed the SSL certificates on your website, they will either prompt you to download the certificates or email them to you directly. Once you received the certificates
+Once your namespace provider generated and installed the SSL certificates on your website, they will either prompt you to download the certificates or email them to you directly. Once you received the certificates combine all the certificates that you received into one public certificate.
+
+### Windows
+```
+# CMD
+type RootCert.crt IntermediaryCert1.crt IntermediaryCert2.crt OtherCert.crt >> public-cert.crt
+```
+
+### Linux
+```
+cat RootCert.crt IntermediaryCert1.crt IntermediaryCert2.crt OtherCert.crt >> public-cert.crt
+```
 
 
 ## Enabling the Apache modules
+
+
 
 ## Setting up the website Apache reverse-proxy
 
