@@ -5,3 +5,4 @@
 3) [Firebase database configuration](https://github.com/CSharpTeoMan911/ThetaFTP/wiki/Firebase-database-configuration)
 4) [Two step authentication](https://github.com/CSharpTeoMan911/ThetaFTP/wiki/Two-step-authentication)
 5) [Password salting](https://github.com/CSharpTeoMan911/ThetaFTP/wiki/Password-salting)
+6) [File encryption](https://github.com/CSharpTeoMan911/ThetaFTP/wiki/File-encryption)
