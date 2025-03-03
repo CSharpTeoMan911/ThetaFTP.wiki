@@ -64,9 +64,82 @@ cat RootCert.crt IntermediaryCert1.crt IntermediaryCert2.crt OtherCert.crt >> pu
 
 ## Enabling the Apache modules
 
+Because **Apache Server** will be used to perform reverse-proxy to the server application, and also because the server application uses **Web Sockets** to allow clients to connect to the server, web socket modules and proxy modules have to be enabled on **Apache Server**. This is done using the **a2enmod** utility which stands for **Apache2 Enable Module**.
 
+```
+sudo a2enmod proxy
+sudo a2enmod proxy_wstunnel
+sudo a2enmod proxy_http
+sudo systemctl restart apache2
+```
 
 ## Setting up the website Apache reverse-proxy
+
+### Verify on which address the server application is running
+
+![ThetaFTP running](https://github.com/user-attachments/assets/d376dbd9-1e10-48fd-a152-ea9c6bf03bb5)
+
+
+### Create the reverse-proxy website configuration
+
+Go to the available websites folder in ```C:\Program Files\Apache Software Foundation\Apache2.2\conf\``` on Windows, or ```/etc/apache2``` on Linux and create your website's configuration file (e.g. ```YourWebsiteName.conf```). Within it copy the configuration below.
+
+
+```
+<VirtualHost *:80>
+        # Name of the server admin
+        ServerAdmin webmaster@localhost
+
+        # Location of the website's directory to pass the requests too
+        DocumentRoot /var/www/html
+
+
+        # Available loglevels: trace8, ..., trace1, debug, info, notice, warn,
+        # error, crit, alert, emerg.
+        # It is also possible to configure the loglevel for particular
+        # modules, e.g.
+        #LogLevel info ssl:warn
+
+        ErrorLog ${APACHE_LOG_DIR}/error.log
+        CustomLog ${APACHE_LOG_DIR}/access.log combined
+
+        # Redirect all the requests made on port 80 to the address of your website over TLS/SSL 
+        Redirect permanent / https://your-website-address.org
+</VirtualHost>
+
+<VirtualHost _default_:443>
+        # Name of the server admin
+        ServerAdmin webmaster@localhost
+
+        # The CN of your website
+        ServerName theta-drive.org
+
+        # Allow proxy requests
+        ProxyRequests       On
+        
+        # Preserve the address of the proxy host
+        ProxyPreserveHost   On
+
+        # Pass the Web-Socket and HTTP based requests to the server application's IP address.
+        # Replace `localhost:5000` with the origin of the web address where the server 
+        # application is running locally.
+        ProxyPassMatch      ^/_blazor/(.*) http://localhost:5000/_blazor/$1
+        ProxyPass           /_blazor ws://localhost:5000/_blazor
+        ProxyPass           / http://localhost:5000/
+        ProxyPassReverse    / http://localhost:5000/
+
+        # The path to the public certificate created from all the intermediary and non-intermediary certificates
+        SSLCertificateFile /etc/apache2/theta-drive-certs/public-cert.crt
+
+        # The path to the private key used to create the CSR
+        SSLCertificateKeyFile /etc/apache2/theta-drive-certs/private.key
+
+        ErrorLog ${APACHE_LOG_DIR}/error.log
+        CustomLog ${APACHE_LOG_DIR}/access.log combined
+</VirtualHost>
+```
+
+
 
 
 
