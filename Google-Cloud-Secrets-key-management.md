@@ -1,3 +1,7 @@
+# Increased security by using Google Cloud Secrets
+
+The **MySQL password**, **Firebase database admin token**, **SMTP password**, **server salt**, **SSL certificate password**, and the **AES key**, can be stored securely in the **Google Cloud** without exposing them to attackers by storing them in plain-text within the configuration file. This is the recommended way of setting up and storing the passwords and keys within this server application.
+
 # Enable the Google Secrets API
 
 ## Create Google Cloud project
@@ -35,8 +39,10 @@ Afterwards, go in the API section and enable the **Google Secrets API**
 ![Eva_Capture827749944](https://github.com/user-attachments/assets/dae5a7da-7d2f-4db1-830f-f0a5f4cc8c0c)
 ![Eva_Capture21678921](https://github.com/user-attachments/assets/98939fd0-53dc-4611-b100-c2df03c3e5fa)
 
-## Check if the OAuth client is linked to the **Google Secrets API**
+### Check if the OAuth client is linked to the **Google Secrets API**
 
 ![Eva_Capture1575661100](https://github.com/user-attachments/assets/80071a1e-caf2-4776-8a81-21fe8e0eb3f7)
 ![Eva_Capture1943723715](https://github.com/user-attachments/assets/9f219699-4e70-46c8-9f37-e774fb9045ec)
+
+# 
 
