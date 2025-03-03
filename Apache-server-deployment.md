@@ -139,6 +139,23 @@ Go to the available websites folder in ```C:\Program Files\Apache Software Found
 </VirtualHost>
 ```
 
+# Start the website reverse-proxy config
+
+To load the site config, the configuration must be enabled with the **a2ensite** utility, which stands for **Apache2 Enable Website**, and then restarting the **Apache Server**. When the service will restart, the user will be prompted to enter the password of the **private certificate** file used to generate the **CSR**.
+
+## Linux
+```
+sudo a2ensite YourWebsiteName.conf
+sudo systemctl restart apache2
+```
+
+## Windows
+```
+a2ensite YourWebsiteName.conf
+apache -k restart
+```
+
+
 
 
 
