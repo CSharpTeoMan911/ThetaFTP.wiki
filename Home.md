@@ -4,3 +4,4 @@
 2) [MySQL database configuration](https://github.com/CSharpTeoMan911/ThetaFTP/wiki/MySQL-database-configuration)
 3) [Firebase database configuration](https://github.com/CSharpTeoMan911/ThetaFTP/wiki/Firebase-database-configuration)
 4) [Two step authentication](https://github.com/CSharpTeoMan911/ThetaFTP/wiki/Two-step-authentication)
+4) [Password salting](https://github.com/CSharpTeoMan911/ThetaFTP/wiki/Password-salting)
