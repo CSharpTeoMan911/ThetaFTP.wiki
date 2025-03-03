@@ -1,6 +1,6 @@
 # Enable or disable local storage encryption
 
-To enable/disable the server to encrypt sensitive information that will be stored in the user's browser such as session keys, modify the field below accordingly within the server configuration file.
+To enable/disable the function which allows the server to encrypt sensitive information that will be stored in the user's browser such as session keys, modify the field below accordingly within the server configuration file.
 
 ```
   "use_secure_local_storage": true,
