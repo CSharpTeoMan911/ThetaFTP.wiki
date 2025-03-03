@@ -26,7 +26,30 @@ Copy the database rules from the **firebase_database_rules.json** into the rules
 ![Eva_Capture1649772397](https://github.com/user-attachments/assets/7d8b6fe6-44f4-45f8-9978-dc307613eb0b)
 ![Eva_Capture1656007421](https://github.com/user-attachments/assets/3d81d0c4-f648-449b-b54c-a9f9ce8b3b5b)
 
+# Configure the server configuration file (server_settings.json)
 
+## Set the server to use MySQL as the database system
+
+The server is pre-configured to use **MySQL** database by default. To set the server to use **Firebase** as its database system, set the value of the field **use_firebase** in the configuration file to **true** as shown below.
+
+```
+...
+ "use_firebase": true,
+...
+```
+
+## Set the database url, api key, and authorisation domain
+
+Copy the fields **authDomain**, **databaseURL**, and **apiKey** from the Firebase app configuration file into their respective fields within the server configuration file.
+
+![Eva_Capture1721544213](https://github.com/user-attachments/assets/8026bafc-9c5e-4d2c-a2d8-d788ad3b4e7d)
+
+
+```
+  "firebase_database_url": "!!! REPLACE WITH FIREBASE DATABASE URL !!!",
+  "firebase_api_key": "AIzaSyC-r3ggHI84_f6MkRf5ZK9vxMkCGA26BW4",
+  "firebase_auth_domain": "https://thetatest-57a1f-default-rtdb.firebaseio.com",
+```
 
 
 
