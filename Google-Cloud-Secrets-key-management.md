@@ -110,15 +110,68 @@ By enabling the Google Secrets manager in the server's configuration file all th
 
 ## Setting up the AES encryption key Google Secret 
 
+### Initiate the secret
+
+Create a secret and either copy and paste the contents of the **aes_key.json** file or upload the file to be used as the secret's value
+
+![Eva_Capture527134247](https://github.com/user-attachments/assets/b4ab36d4-5459-4045-aa0a-aa6864d9efe5)
+
+![Eva_Capture1780602604](https://github.com/user-attachments/assets/283e5911-dd64-440f-8acb-b95c80d79054)
+
+### Remove the key from the application's directory
+
+Either delete the **aes_key.json** file or move it on the cloud to ensure attackers do not have access to the file encryption key.
+
+
 ## Setting up the server salt Google Secret 
+
+### Initiate the secret
+
+Create a secret and use a random string as its value to be used as the salt.
+
+![Eva_Capture527134247](https://github.com/user-attachments/assets/b4ab36d4-5459-4045-aa0a-aa6864d9efe5)
+
+![Eva_Capture1568411600](https://github.com/user-attachments/assets/4027b2e1-ab10-4621-a2c1-633191e6caa0)
+
+
 
 ## Setting up the Firebase admin token Google Secret 
 
+### Initiate the secret
+
+Create a secret and use the Firebase admin token as its value
+
+![Eva_Capture527134247](https://github.com/user-attachments/assets/b4ab36d4-5459-4045-aa0a-aa6864d9efe5)
+
+![Eva_Capture1982934493](https://github.com/user-attachments/assets/7945b118-ceae-41ed-b03b-993ea201a0b2)
+
+
 ## Setting up the MySQL password Google Secret 
+
+Create a secret and use the Firebase admin token as its value
+
+![Eva_Capture527134247](https://github.com/user-attachments/assets/b4ab36d4-5459-4045-aa0a-aa6864d9efe5)
+
+![Eva_Capture2040699542](https://github.com/user-attachments/assets/8a14e0c3-5de7-4fc2-bc0e-66fe5365f74f)
+
+
 
 ## Setting up the SMTP password Google Secret
 
+Create a secret and use the Firebase admin token as its value
+
+![Eva_Capture527134247](https://github.com/user-attachments/assets/b4ab36d4-5459-4045-aa0a-aa6864d9efe5)
+
+![Eva_Capture285780250](https://github.com/user-attachments/assets/fab58305-3efa-4d4e-9bd5-894768375878)
+
+
 ## Setting up the custom server certificate password Google Secret
+
+Create a secret and use the Firebase admin token as its value
+
+![Eva_Capture527134247](https://github.com/user-attachments/assets/b4ab36d4-5459-4045-aa0a-aa6864d9efe5)
+
+![Eva_Capture555786997](https://github.com/user-attachments/assets/c7e1ad3c-0fa0-4872-a30b-6d7fdeba3669)
 
 
 
