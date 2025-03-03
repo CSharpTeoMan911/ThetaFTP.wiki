@@ -35,15 +35,15 @@ ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'password
 The database file is named **Theta_FTP.sql**, and is included both in the application's source code and the release binaries. Simply run the command below to create the database and load the tables and triggers into MySQL for the applications database, from the database file.
 
 ```
-#############################################################################################################################
-#                                                              NOTE                                                         #
-#############################################################################################################################
-# Use '/' as path separators on both Windows and Linux                                                                      #
-#                                                                                                                           #
-# (e.g. Linux) mysql -u root -p -e "CREATE DATABASE thetadrive;USE thetadrive;SOURCE /etc/database/Theta_FTP.sql;"            #
-#                                                                                                                           #
-# (e.g. Windows) mysql -u root -p -e "CREATE DATABASE thetadrive;USE thetadrive;SOURCE C:/Users/User/Desktop/;Theta_FTP.sql;" #
-#############################################################################################################################
+##############################################################################################################################
+#                                                              NOTE                                                          #
+##############################################################################################################################
+# Use '/' as path separators on both Windows and Linux                                                                       #
+#                                                                                                                            #
+# (e.g. Linux) mysql -u root -p -e "CREATE DATABASE thetadrive;USE thetadrive;SOURCE /etc/database/Theta_FTP.sql;"           #
+#                                                                                                                            #
+# (e.g. Windows) mysql -u root -p -e "CREATE DATABASE thetadrive;USE thetadrive;SOURCE C:/Users/User/Desktop/Theta_FTP.sql;" #
+##############################################################################################################################
 
 mysql -u root -p -e "CREATE DATABASE thetadrive;USE thetadrive;SOURCE /etc/database/Theta_FTP.sql;"
 ```
