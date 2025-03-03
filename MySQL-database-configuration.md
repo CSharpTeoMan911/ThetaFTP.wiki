@@ -52,6 +52,16 @@ mysql -u root -p -e "CREATE DATABASE thetadrive;USE thetadrive;SOURCE /etc/datab
 
 The configurations are loaded into the application at start-up. Any configuration updated or inserted into the configuration file require the application to be restarted to be processed by the application.
 
+## Set the server to use MySQL as the database system
+
+The server application comes pre-configured by default to use **MySQL** as the database system. If the configuration changed and/or it does not use the MySQL database, modify the field below.
+
+```
+...
+ "use_firebase": false,
+...
+```
+
 ## Configure the IP address of the database
 
 The server application comes pre-configured by default to use the **127.0.0.1** IP address to communicate with the database. If **MySQL** was installed on another server and/or is configured to listen for connections on another address, configure the server to connect to the **MySQL** IP address by modifying the field below.
