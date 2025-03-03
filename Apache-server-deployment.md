@@ -37,7 +37,19 @@ sudo apt install apache2
 
 ## Generating a CSR (Certificate Singing Request) for your domain name using OpenSSL
 
+Your namespace provider will ask you to provide a **CSR** in order to generate and install an **SSL** certificate on your website. A **CSR** is a document used to create a public key certificate (client certificate) and transitive certificates (certificate chain certificates) that will complement the public key certificate to make the certificate as a whole valid and secure, based on a private key.
+
+```
+# Generate a Certificate Singing Request and a Private Key
+openssl req -out CSR.csr -new -newkey rsa:2048 -keyout privatekey.key
+```
+
+During the certificate generation you will be prompted to set multiple values. The two most important values are the **certificate password** and the **CN** (Common Name) attribute. The **CN** is the root origin of your website. For example if your website is ```https://cool-net.com``` your **CN** is ```cool-net.com```. If the **CN** entered is not valid, the website will not be able to perform any TLS/SSL encryption operations on your website.
+
 ## Formatting the domain name SSL certificates
+
+Once your namespace provider generated and installed the SSL certificates on your website, they will either prompt you to download the certificates or email them to you directly. Once you received the certificates
+
 
 ## Enabling the Apache modules
 
