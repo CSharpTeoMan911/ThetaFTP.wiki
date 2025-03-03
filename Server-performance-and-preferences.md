@@ -1,1 +1,107 @@
-#
+# Enable or disable local storage encryption
+
+To enable/disable the server to encrypt sensitive information that will be stored in the user's browser such as session keys, modify the field below accordingly within the server configuration file.
+
+```
+  "use_secure_local_storage": true,
+```
+
+
+# Set a custom server IP address and port number (server_settings.json)
+
+## Allow the server application to use custom IP address and port numbers
+
+To enable/disable the usage of custom IP addresses and port numbers modify the field below accordingly within the server configuration file.
+
+```
+  "use_custom_ip_kestrel_config": false,
+```
+
+## Set custom IP addresses and port numbers
+
+To set up custom IP addresses and port numbers modify the fields below accordingly within the server configuration file.
+
+```
+  "server_ip_address": "127.0.0.1",
+  "server_port": 8000,
+```
+
+## Set the number of data write operations per second
+
+The server comes pre-configured to be able to read from the network and write on the disk 122 MB each second (102 KB * 1200 times per second). To set the number of write operations each second modify the field below within the configuration file.
+
+```
+
+```
+
+## Set the client connection timeout
+
+The server comes pre-set to time-out inactive connections after of period of 600 seconds. To set the maximum connection timeout period modify the field below within the configuration file.
+
+```
+  "ConnectionTimeoutSeconds": 600,
+```
+
+## Set the client to validate SSL certificates and SSL certificate chains
+
+To make the clients making API requests within the server app, to check the validity of the SSL certificate and/or the validity of the SSL certificate chain associated with the server's modify the fields below within the configuration file.
+
+```
+  "validate_ssl_certificates": false,
+  "validate_ssl_certificate_chain": false,
+```
+
+
+## Make the server enforce HTTPS connections on client connections
+To make the server enforce HTTPS connections on each client connection modify the field below within the configuration file.
+
+```
+  "enforce_https": true,
+```
+
+## Set the client to validate the SSL certificate domain name
+
+To make the clients making API requests within the server app, to check if the domain name of the website matches the one within the SSL certificate modify the field below within the configuration file.
+
+```
+  "ensure_host_name_and_certificate_domain_name_match": false,
+```
+
+## Set Hyper Strict Transport Security (HSTS) header expiration date
+
+To set the expiration date in days of the **HSTS** header modify the field below within the configuration file.
+
+```
+  "hsts_max_age_days": 730,
+```
+
+
+## Set the maximum number of concurrent (simultaneous) client connections
+
+The default value is **null** and this means that the server will handle an unlimited number of concurrent connections. To set the maximum number of client connections that the server can handle modify the field below within the configuration file.
+
+```
+  "max_concurent_connections": null,
+```
+
+## Set the maximum request buffer size in bytes
+
+The default value is **null** and if the value is either null or less than 10 MB, the value will be 10 MB. To set the maximum request buffer size modify the field below within the configuration file.
+
+```
+  "max_request_buffer_size": null,
+```
+
+
+## Set the maximum response buffer size in bytes
+
+The default value is **null**, which defaults to a value of 64 KB. To set the maximum response buffer size modify the field below within the configuration file.
+
+```
+   "max_response_buffer_size": null
+```
+
+
+
+
+
