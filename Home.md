@@ -1,2 +1,12 @@
 ![OmegaDrive](https://github.com/user-attachments/assets/14d6d4c0-3b28-4dd1-835d-aeb4998dd135)
 
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+10)
