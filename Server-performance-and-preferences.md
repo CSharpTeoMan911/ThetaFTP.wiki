@@ -30,7 +30,7 @@ To set up custom IP addresses and port numbers modify the fields below according
 The server comes pre-configured to be able to read from the network and write on the disk 122 MB each second (102 KB * 1200 times per second). To set the number of write operations each second modify the field below within the configuration file.
 
 ```
-
+  "WriteOperationsPerSecond": 1200,
 ```
 
 ## Set the client connection timeout
