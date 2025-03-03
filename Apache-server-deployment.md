@@ -82,7 +82,7 @@ sudo systemctl restart apache2
 
 ### Create the reverse-proxy website configuration
 
-Go to the available websites folder in ```C:\Program Files\Apache Software Foundation\Apache2.2\conf\``` on Windows, or ```/etc/apache2``` on Linux and create your website's configuration file (e.g. ```YourWebsiteName.conf```). Within it copy the configuration below.
+Go to the available websites folder in ```C:\Program Files\Apache Software Foundation\Apache2.2\conf\``` on Windows, or ```/etc/apache2``` on Linux and create your website's configuration file (e.g. ```YourWebsiteName.conf```). Within it copy the configuration below. The configuration below is redirecting all the HTTP requests made on port 80 to the website, to TLS/SSL encrypted HTTPS connections at port 443. Then, **Apache Server** will use the public certificate generated earlier to perform encryption tasks during the TLS/SSL handshake, and the private certificate generated with the **CSR** to perform decryption tasks during the SSL/TLS handshake. In the configuration file below replace ```localhost:5000``` with the origin of the address where the server application is running locally.
 
 
 ```
@@ -112,7 +112,7 @@ Go to the available websites folder in ```C:\Program Files\Apache Software Found
         ServerAdmin webmaster@localhost
 
         # The CN of your website
-        ServerName theta-drive.org
+        ServerName your-website-address.org
 
         # Allow proxy requests
         ProxyRequests       On
