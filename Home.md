@@ -2,4 +2,4 @@
 
 Welcome to **Omega Drive Wiki**. Here are all the steps that must be taken to deploy and configure the application.
 
-1) [Application startup](https://github.com/CSharpTeoMan911/ThetaFTP/wiki/Application-startup)](https://github.com/CSharpTeoMan911/ThetaFTP/wiki/Application-startup#startup)
+1) [Application startup](https://github.com/CSharpTeoMan911/ThetaFTP/wiki/Application-startup#startup)
