@@ -133,6 +133,16 @@ Create a secret and use a random string as its value to be used as the salt.
 
 ![Eva_Capture1568411600](https://github.com/user-attachments/assets/4027b2e1-ab10-4621-a2c1-633191e6caa0)
 
+### Remove the existing data from the configuration file
+
+Ensure that the field displayed below does not contain the secret value to prevent attackers from gaining access to it.
+
+```
+...
+  "server_salt": "",
+...
+```
+
 
 
 ## Setting up the Firebase admin token Google Secret 
@@ -145,6 +155,15 @@ Create a secret and use the Firebase admin token as its value
 
 ![Eva_Capture1982934493](https://github.com/user-attachments/assets/7945b118-ceae-41ed-b03b-993ea201a0b2)
 
+### Remove the existing data from the configuration file
+
+Ensure that the field displayed below does not contain the secret value to prevent attackers from gaining access to it.
+
+```
+...
+ "firebase_admin_token": "",
+...
+```
 
 ## Setting up the MySQL password Google Secret 
 
@@ -154,7 +173,15 @@ Create a secret and use the Firebase admin token as its value
 
 ![Eva_Capture2040699542](https://github.com/user-attachments/assets/8a14e0c3-5de7-4fc2-bc0e-66fe5365f74f)
 
+### Remove the existing data from the configuration file
 
+Ensure that the field displayed below does not contain the secret value to prevent attackers from gaining access to it.
+
+```
+...
+"mysql_user_password": "",
+...
+```
 
 ## Setting up the SMTP password Google Secret
 
@@ -164,6 +191,15 @@ Create a secret and use the Firebase admin token as its value
 
 ![Eva_Capture285780250](https://github.com/user-attachments/assets/fab58305-3efa-4d4e-9bd5-894768375878)
 
+### Remove the existing data from the configuration file
+
+Ensure that the field displayed below does not contain the secret value to prevent attackers from gaining access to it.
+
+```
+...
+  "smtp_password": "",
+...
+```
 
 ## Setting up the custom server certificate password Google Secret
 
@@ -173,7 +209,15 @@ Create a secret and use the Firebase admin token as its value
 
 ![Eva_Capture555786997](https://github.com/user-attachments/assets/c7e1ad3c-0fa0-4872-a30b-6d7fdeba3669)
 
+### Remove the existing data from the configuration file
 
+Ensure that the field displayed below does not contain the secret value to prevent attackers from gaining access to it.
+
+```
+...
+"custom_server_certificate_password": "",
+...
+```
 
 
 
