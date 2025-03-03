@@ -4,4 +4,4 @@ Welcome to **Omega Drive Wiki**. Here are all the steps that must be taken to de
 
 1) [Application startup](https://github.com/CSharpTeoMan911/ThetaFTP/wiki/Application-startup)
 2) [MySQL database configuration](https://github.com/CSharpTeoMan911/ThetaFTP/wiki/MySQL-database-configuration)
-3) [MySQL database configuration](https://github.com/CSharpTeoMan911/ThetaFTP/wiki/MySQL-database-configuration)
+3) [Firebase database configuration](https://github.com/CSharpTeoMan911/ThetaFTP/wiki/Firebase-database-configuration)
