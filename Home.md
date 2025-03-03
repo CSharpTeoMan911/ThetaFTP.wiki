@@ -8,4 +8,5 @@
 6) [File encryption](https://github.com/CSharpTeoMan911/ThetaFTP/wiki/File-encryption)
 7) [Google Cloud Secrets key management](https://github.com/CSharpTeoMan911/ThetaFTP/wiki/Google-Cloud-Secrets-key-management)
 8) [Server performance and preferences](https://github.com/CSharpTeoMan911/ThetaFTP/wiki/Server-performance-and-preferences)
-9)
+9) [Custom SSL certificate setup](https://github.com/CSharpTeoMan911/ThetaFTP/wiki/Custom-SSL-certificate-setup)
+10) 
