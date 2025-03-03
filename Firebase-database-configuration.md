@@ -42,14 +42,14 @@ The server is pre-configured to use **MySQL** database by default. To set the se
 
 Copy the fields **authDomain**, **databaseURL**, and **apiKey** from the Firebase app configuration file into their respective fields within the server configuration file.
 
+```
+  "firebase_database_url": "https://thetatest-57a1f-default-rtdb.firebaseio.com",
+  "firebase_api_key": "AIzaSyC-r3ggHI84_f6MkRf5ZK9vxMkCGA26BW4",
+  "firebase_auth_domain": "thetatest-57a1f.firebaseapp.com",
+```
+
 ![Eva_Capture1721544213](https://github.com/user-attachments/assets/8026bafc-9c5e-4d2c-a2d8-d788ad3b4e7d)
 
-
-```
-  "firebase_database_url": "!!! REPLACE WITH FIREBASE DATABASE URL !!!",
-  "firebase_api_key": "AIzaSyC-r3ggHI84_f6MkRf5ZK9vxMkCGA26BW4",
-  "firebase_auth_domain": "https://thetatest-57a1f-default-rtdb.firebaseio.com",
-```
 
 
 
