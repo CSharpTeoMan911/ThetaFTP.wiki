@@ -54,7 +54,7 @@ The configurations are loaded into the application at start-up. Any configuratio
 
 ## Set the server to use MySQL as the database system
 
-The server application comes pre-configured by default to use **MySQL** as the database system. If the configuration changed and/or it does not use the MySQL database, modify the field below.
+The server application comes pre-configured by default to use **MySQL** as the database system. If the configuration changed and/or it does not use the MySQL database, set the **use_firebase** field with the value **false**, as shown below.
 
 ```
 ...
