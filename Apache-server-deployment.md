@@ -1,5 +1,9 @@
 ![Apache server](https://github.com/user-attachments/assets/7e86068c-08d7-4900-9da7-51f9a847cc2d)
 
+# Setting up DNS (Domain Name Service)
+
+**DNS** is a protocol used to associate web address to IP addresses, thus making all the requests made to the specified web address go to its associated IP address. Look at the namespace provider's configurations and search for the DNS settings. Afterwards, create an **A record** with your web address as the start point, and your server's IP address as the destination. The DNS registration can take up to 48 hours, so configure the record carefully.
+
 # Setting up the server application
 
 ## Enabling reverse-proxy (server_settings.json)
