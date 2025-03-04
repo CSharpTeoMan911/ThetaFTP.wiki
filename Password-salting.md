@@ -1,6 +1,6 @@
 ## Password hashing
 
-Salting passwords give extra security to server applications. This procedure is strengthening the security by passing the password string through a mathematical function called a **Hash**. The **Hash** is a one way function, meaning that to get back to the original data, the input must be guessed, hashed, and then compared with the output to validate if the input guessed is the same as the targeted value.
+Hashing passwords give extra security to server applications. This procedure is strengthening the security by passing the password string through a mathematical function called a **Hash**. The **Hash** is a one way function, meaning that to get back to the original data, the input must be guessed, hashed, and then compared with the output to validate if the input guessed is the same as the targeted value.
 
 ![Normal hashing procedure](https://github.com/user-attachments/assets/879e3577-e784-4a56-9279-b1ff99a0df9b)
 
