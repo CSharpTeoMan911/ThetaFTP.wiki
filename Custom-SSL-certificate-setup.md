@@ -84,7 +84,7 @@ To set the key encryption strength in bits, modify the field below within the **
   "key_encryption_strength_in_bits": 2048,
 ```
 
-## Set the key encryption strength in bits
+## Set the SSL certificate password
 
 To set the SSL certificate password, modify the field below within the **certificate_generation.json** file.
 
