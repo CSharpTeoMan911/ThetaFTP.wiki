@@ -6,7 +6,7 @@ Hashing passwords give extra security to server applications. This procedure is 
 
 ## Password hashing using salting
 
-The procedure that must be done by an attacker to gain the original password, is to guess randomly the input hash it and compare it with the targeted value, if it gains access to the database. It is a computationally expensive procedure, but it is feasible. To reduce the chances of an attacker to guess the password, salting is used. Salting will force an attacker to guess the password, as well as the string characters mixed with the password, as well as their position. This procedure makes password guessing impossible for an attacker.
+The procedure that must be done by an attacker to gain the original password, is to guess randomly the input, hash it, and compare it with the targeted value, if it gains access to the database. It is a computationally expensive procedure, but it is feasible. To reduce the chances of an attacker to guess the password, salting is used. Salting will force an attacker to guess the password, as well as the string characters mixed with the password, as well as their position. This procedure makes password guessing impossible for an attacker.
 
 ![Salt hashing procedure](https://github.com/user-attachments/assets/50e29947-0887-44c4-aa72-a40afc46f195)
 
