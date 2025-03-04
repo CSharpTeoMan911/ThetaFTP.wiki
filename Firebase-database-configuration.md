@@ -28,7 +28,7 @@ Copy the database rules from the **firebase_database_rules.json** into the rules
 
 # Configure the server configuration file (server_settings.json)
 
-## Set the server to use MySQL as the database system
+## Set the server to use Firebase as the database system
 
 The server is pre-configured to use **MySQL** database by default. To set the server to use **Firebase** as its database system, set the value of the field **use_firebase** in the configuration file to **true** as shown below.
 
