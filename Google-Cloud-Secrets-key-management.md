@@ -108,6 +108,9 @@ By enabling the Google Secrets manager in the server's configuration file all th
 ...
 ```
 
+<br/>
+<br/>
+
 ## Setting up the AES encryption key Google Secret 
 
 ### Initiate the secret
@@ -121,6 +124,25 @@ Create a secret and either copy and paste the contents of the **aes_key.json** f
 ### Remove the key from the application's directory
 
 Either delete the **aes_key.json** file or move it on the cloud to ensure attackers do not have access to the file encryption key.
+
+### Add the secret URL
+
+Add the Google Secret URL by modifying the field below within the server configuration file.
+
+```
+  "aes_encryption_key_secret_url": "!!! REPLACE WITH SECRET URL !!!",
+```
+
+### Set up the secret version
+
+Add the Google Secret version by modifying the field below within the server configuration file. Secret versions are values associated with the secret. Each time you upload a value within the secret manager, the new value is marked with a version that is the value of the previous version +1.
+
+```
+  "aes_encryption_key_version": "1",
+```
+
+<br/>
+<br/>
 
 
 ## Setting up the server salt Google Secret 
@@ -138,12 +160,27 @@ Create a secret and use a random string as its value to be used as the salt.
 Ensure that the field displayed below does not contain the secret value to prevent attackers from gaining access to it.
 
 ```
-...
-  "server_salt": "",
-...
+  "smtp_password": "",
 ```
 
+### Add the secret URL
 
+Add the Google Secret URL by modifying the field below within the server configuration file.
+
+```
+  "smtp_password_secret_url": "!!! REPLACE WITH SECRET URL !!!",
+```
+
+### Set up the secret version
+
+Add the Google Secret version by modifying the field below within the server configuration file. Secret versions are values associated with the secret. Each time you upload a value within the secret manager, the new value is marked with a version that is the value of the previous version +1.
+
+```
+  "smtp_password_secret_version": "1",
+```
+
+<br/>
+<br/>
 
 ## Setting up the Firebase admin token Google Secret 
 
@@ -165,6 +202,25 @@ Ensure that the field displayed below does not contain the secret value to preve
 ...
 ```
 
+### Add the secret URL
+
+Add the Google Secret URL by modifying the field below within the server configuration file.
+
+```
+  "firebase_admin_token_secret_url": "!!! REPLACE WITH SECRET URL !!!",
+```
+
+### Set up the secret version
+
+Add the Google Secret version by modifying the field below within the server configuration file. Secret versions are values associated with the secret. Each time you upload a value within the secret manager, the new value is marked with a version that is the value of the previous version +1.
+
+```
+  "firebase_admin_token_secret_version": "1",
+```
+
+<br/>
+<br/>
+
 ## Setting up the MySQL password Google Secret 
 
 Create a secret and use the Firebase admin token as its value
@@ -182,6 +238,25 @@ Ensure that the field displayed below does not contain the secret value to preve
 "mysql_user_password": "",
 ...
 ```
+
+### Add the secret URL
+
+Add the Google Secret URL by modifying the field below within the server configuration file.
+
+```
+  "mysql_user_password_secret_url": "!!! REPLACE WITH SECRET URL !!!",
+```
+
+### Set up the secret version
+
+Add the Google Secret version by modifying the field below within the server configuration file. Secret versions are values associated with the secret. Each time you upload a value within the secret manager, the new value is marked with a version that is the value of the previous version +1.
+
+```
+  "mysql_user_password_secret_version": "1",
+```
+
+<br/>
+<br/>
 
 ## Setting up the SMTP password Google Secret
 
@@ -201,6 +276,25 @@ Ensure that the field displayed below does not contain the secret value to preve
 ...
 ```
 
+### Add the secret URL
+
+Add the Google Secret URL by modifying the field below within the server configuration file.
+
+```
+  "smtp_password_secret_url": "!!! REPLACE WITH SECRET URL !!!",
+```
+
+### Set up the secret version
+
+Add the Google Secret version by modifying the field below within the server configuration file. Secret versions are values associated with the secret. Each time you upload a value within the secret manager, the new value is marked with a version that is the value of the previous version +1.
+
+```
+  "smtp_password_secret_version": "1",
+```
+
+<br/>
+<br/>
+
 ## Setting up the custom server certificate password Google Secret
 
 Create a secret and use the Firebase admin token as its value
@@ -217,6 +311,22 @@ Ensure that the field displayed below does not contain the secret value to preve
 ...
 "custom_server_certificate_password": "",
 ...
+```
+
+### Add the secret URL
+
+Add the Google Secret URL by modifying the field below within the server configuration file.
+
+```
+  "custom_server_certificate_password_secret_url": "!!! REPLACE WITH SECRET URL !!!",
+```
+
+### Set up the secret version
+
+Add the Google Secret version by modifying the field below within the server configuration file. Secret versions are values associated with the secret. Each time you upload a value within the secret manager, the new value is marked with a version that is the value of the previous version +1.
+
+```
+  "custom_server_certificate_password_secret_version": "1",
 ```
 
 
