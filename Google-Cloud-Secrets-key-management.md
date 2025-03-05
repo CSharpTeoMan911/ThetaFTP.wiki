@@ -143,6 +143,8 @@ Add the Google Secret version by modifying the field below within the server con
 
 <br/>
 <br/>
+<br/>
+<br/>
 
 
 ## Setting up the server salt Google Secret 
@@ -179,6 +181,8 @@ Add the Google Secret version by modifying the field below within the server con
   "smtp_password_secret_version": "1",
 ```
 
+<br/>
+<br/>
 <br/>
 <br/>
 
@@ -220,6 +224,8 @@ Add the Google Secret version by modifying the field below within the server con
 
 <br/>
 <br/>
+<br/>
+<br/>
 
 ## Setting up the MySQL password Google Secret 
 
@@ -257,6 +263,8 @@ Add the Google Secret version by modifying the field below within the server con
 
 <br/>
 <br/>
+<br/>
+<br/>
 
 ## Setting up the SMTP password Google Secret
 
@@ -292,6 +300,8 @@ Add the Google Secret version by modifying the field below within the server con
   "smtp_password_secret_version": "1",
 ```
 
+<br/>
+<br/>
 <br/>
 <br/>
 
