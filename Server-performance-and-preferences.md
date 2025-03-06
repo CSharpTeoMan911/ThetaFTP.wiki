@@ -27,6 +27,12 @@ To set up custom IP addresses and port numbers modify the fields below according
 
 ## Set the number of data write operations per second
 
+### 1️⃣0️⃣1️⃣ File upload binary manipulation mechanisms
+![Memory management for write operations](https://github.com/user-attachments/assets/d83ef538-b0ab-42a0-81f6-09f3526db7d9)
+
+### 1️⃣0️⃣1️⃣ MemoryPool characteristics
+![Memory pool characteristics](https://github.com/user-attachments/assets/5237e2ab-647b-443e-972e-91dd96ad47dd)
+
 The server comes pre-configured to be able to read from the network and write on the disk 20.4 MB each second (102 KB * 200 times per second). To set the number of write operations each second modify the field below within the configuration file.
 
 ```
