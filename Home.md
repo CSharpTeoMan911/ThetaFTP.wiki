@@ -1,6 +1,7 @@
 ![OmegaDrive](https://github.com/user-attachments/assets/14d6d4c0-3b28-4dd1-835d-aeb4998dd135)
 
 1) [Application startup](https://github.com/CSharpTeoMan911/ThetaFTP/wiki/Application-startup)
+2) [Rate limiter (DDos protection)](https://github.com/CSharpTeoMan911/ThetaFTP/wiki/Rate-limiter)
 2) [MySQL database configuration](https://github.com/CSharpTeoMan911/ThetaFTP/wiki/MySQL-database-configuration)
 3) [Firebase database configuration](https://github.com/CSharpTeoMan911/ThetaFTP/wiki/Firebase-database-configuration)
 4) [Password salting](https://github.com/CSharpTeoMan911/ThetaFTP/wiki/Password-salting)
