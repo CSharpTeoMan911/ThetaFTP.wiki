@@ -60,26 +60,6 @@ The app comes pre-configured to allow the use of any host through the use of the
   "AllowedHosts": "*"
 ```
 
-## Set the Forwarded Headers (appsettings.json / appsettings.Development.json)
-
-Forwarded headers are the HTTP headers used in a reverse-proxy configuration that contain information related to the source and the destination. A reverse-proxy is a type of server setup that allows clients to make requests to a set server IP address, which in turn will forward the requests to the destination server's IP address where the application is hosted. Reverse-proxy configurations are used in micro-services architecture to delegate requests across multiple services (which are usually hosted on individual servers), as well as creating a barrier between the service and the client for increased protection and anonymity for both the user and the server as well as well as protecting the server against **DDoS attacks**. The **ThetaFTP** server app comes pre-configured with headers that are compatible with a **Apache Server 2** reverse-proxy setup. To use custom **Forwarded Headers** modify the field in the configuration file displayed below:
-
-```
-  "ForwardedHeaders": {
-    "ForwardedHeaders": "XForwardedFor, XForwardedProto"
-  },
-```
-
-```
-X-Forwarded-For (XFF): Holds information about the client that initiated the request and subsequent proxies in a chain of proxies. This parameter may contain IP addresses and, optionally, port numbers. In a chain of proxy servers, the first parameter indicates the client where the request was first made. Subsequent proxy identifiers follow. The last proxy in the chain isn't in the list of parameters. The last proxy's IP address, and optionally a port number, are available as the remote IP address at the transport layer.
-
-X-Forwarded-Proto (XPF): The value of the originating scheme, HTTP or HTTPS. The value may also be a list of schemes if the request has traversed multiple proxies.
-
-X-Forwarded-Host (XFH): The original value of the Host header field. Usually, proxies don't modify the Host header. See Microsoft Security Advisory CVE-2018-0787 for information on an elevation-of-privileges vulnerability that affects systems where the proxy doesn't validate or restrict Host headers to known good values.
-
-X-Forwarded-Prefix: The original base path requested by the client. This header can be useful for applications to correctly generate URLs, redirects, or links back to the client.
-```
-
 
 ## Set the number of data write operations per second (appsettings.json / appsettings.Development.json)
 
@@ -160,6 +140,34 @@ The default value is **null**, which defaults to a value of 64 KB. To set the ma
 
 ```
    "max_response_buffer_size": null
+```
+
+## Enabling reverse-proxy (appsettings.json / appsettings.Development.json)
+
+To enable/disable reverse-proxy modify the field mentioned below within the server's configuration file
+
+```
+  "is_reverse_proxy": false,
+```
+
+## Set the Forwarded Headers (appsettings.json / appsettings.Development.json)
+
+Forwarded headers are the HTTP headers used in a reverse-proxy configuration that contain information related to the source and the destination. A reverse-proxy is a type of server setup that allows clients to make requests to a set server IP address, which in turn will forward the requests to the destination server's IP address where the application is hosted. Reverse-proxy configurations are used in micro-services architecture to delegate requests across multiple services (which are usually hosted on individual servers), as well as creating a barrier between the service and the client for increased protection and anonymity for both the user and the server as well as well as protecting the server against **DDoS attacks**. The **ThetaFTP** server app comes pre-configured with headers that are compatible with a **Apache Server 2** reverse-proxy setup. To use custom **Forwarded Headers** modify the field in the configuration file displayed below:
+
+```
+  "ForwardedHeaders": {
+    "ForwardedHeaders": "XForwardedFor, XForwardedProto"
+  },
+```
+
+```
+X-Forwarded-For (XFF): Holds information about the client that initiated the request and subsequent proxies in a chain of proxies. This parameter may contain IP addresses and, optionally, port numbers. In a chain of proxy servers, the first parameter indicates the client where the request was first made. Subsequent proxy identifiers follow. The last proxy in the chain isn't in the list of parameters. The last proxy's IP address, and optionally a port number, are available as the remote IP address at the transport layer.
+
+X-Forwarded-Proto (XPF): The value of the originating scheme, HTTP or HTTPS. The value may also be a list of schemes if the request has traversed multiple proxies.
+
+X-Forwarded-Host (XFH): The original value of the Host header field. Usually, proxies don't modify the Host header. See Microsoft Security Advisory CVE-2018-0787 for information on an elevation-of-privileges vulnerability that affects systems where the proxy doesn't validate or restrict Host headers to known good values.
+
+X-Forwarded-Prefix: The original base path requested by the client. This header can be useful for applications to correctly generate URLs, redirects, or links back to the client.
 ```
 
 
