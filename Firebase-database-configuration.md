@@ -26,7 +26,7 @@ Copy the database rules from the **firebase_database_rules.json** into the rules
 ![Eva_Capture1649772397](https://github.com/user-attachments/assets/7d8b6fe6-44f4-45f8-9978-dc307613eb0b)
 ![Eva_Capture1656007421](https://github.com/user-attachments/assets/3d81d0c4-f648-449b-b54c-a9f9ce8b3b5b)
 
-# Configure the server configuration file (server_settings.json)
+# Configure the server configuration file (appsettings.json / appsettings.Development.json)
 
 ## Set the server to use Firebase as the database system
 
