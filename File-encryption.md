@@ -16,7 +16,7 @@ The key generation configuration file comes pre-configured to use the highest av
 }
 ```
 
-# Configure the application to use file encryption (server_settings.json)
+# Configure the application to use file encryption (appsettings.json / appsettings.Development.json)
 
 The configurations are loaded into the application at start-up. Any configuration updated or inserted into the configuration file require the application to be restarted to be processed by the application.
 
