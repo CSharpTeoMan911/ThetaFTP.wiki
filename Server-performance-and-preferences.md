@@ -1,3 +1,18 @@
+## Set the log levels for ASP.NET functions and other functions **(e.g. requests, host URL, etc.)** (appsettings.json / appsettings.Development.json)
+
+To set the console log levels, modify the field below accordingly within the server configuration file. The log level values for both the ```Microsoft.AspNetCore``` **(ASP.NET functions)** field and the ```Default``` **(Default functions)** field are ```None```, ```Information```, ```Warning```, and ```Critical```. The ```Information``` level will log data that is basic information, warnings, and errors. The ```None``` level will not display any information. The ```Warning``` level will disregard basic information and it will log only warning and error data. The ```Critical``` level will log only error data. For the ```Production``` environment is recommended that the values for both the ```Microsoft.AspNetCore``` and ```Default``` fields is set to ```None``` in order for the app to not be able to divulge any sensitive data such as **passwords** and **API keys** to any potential attacker.
+
+```
+  "Logging": {
+    "LogLevel": {
+      "Microsoft.AspNetCore": "Warning",
+      "Default": "Information"
+    }
+  }
+```
+
+
+
 ## Enable or disable local storage encryption (appsettings.json / appsettings.Development.json)
 
 To enable/disable the function which allows the server to encrypt sensitive information that will be stored in the user's browser such as session keys, modify the field below accordingly within the server configuration file.
@@ -6,7 +21,7 @@ To enable/disable the function which allows the server to encrypt sensitive info
   "use_secure_local_storage": true,
 ```
 
-## Set a custom server IP address and allowed hosts
+## Set a custom server IP address and allowed hosts (appsettings.json / appsettings.Development.json)
 
 ### Set custom IP addresses and port numbers
 
@@ -45,7 +60,7 @@ The app comes pre-configured to allow the use of any host through the use of the
   "AllowedHosts": "*"
 ```
 
-## Set the number of data write operations per second
+## Set the number of data write operations per second (appsettings.json / appsettings.Development.json)
 
 ### 1️⃣0️⃣1️⃣ File upload binary manipulation mechanisms
 ![Memory management for write operations](https://github.com/user-attachments/assets/d83ef538-b0ab-42a0-81f6-09f3526db7d9)
@@ -59,7 +74,7 @@ The server comes pre-configured to be able to read from the network and write on
   "WriteOperationsPerSecond": 200,
 ```
 
-## Set the client connection timeout
+## Set the client connection timeout (appsettings.json / appsettings.Development.json)
 
 The server comes pre-set to time-out inactive connections after of period of 600 seconds. To set the maximum connection timeout period modify the field below within the configuration file.
 
@@ -67,7 +82,7 @@ The server comes pre-set to time-out inactive connections after of period of 600
   "ConnectionTimeoutSeconds": 600,
 ```
 
-## Set the client to validate SSL certificates and SSL certificate chains
+## Set the client to validate SSL certificates and SSL certificate chains (appsettings.json / appsettings.Development.json)
 
 To make the clients making API requests within the server app, to check the validity of the SSL certificate and/or the validity of the SSL certificate chain associated with the server's modify the fields below within the configuration file.
 
@@ -77,14 +92,14 @@ To make the clients making API requests within the server app, to check the vali
 ```
 
 
-## Make the server enforce HTTPS connections on client connections
+## Make the server enforce HTTPS connections on client connections (appsettings.json / appsettings.Development.json)
 To make the server enforce HTTPS connections on each client connection modify the field below within the configuration file.
 
 ```
   "enforce_https": true,
 ```
 
-## Set the client to validate the SSL certificate domain name
+## Set the client to validate the SSL certificate domain name (appsettings.json / appsettings.Development.json)
 
 To make the clients making API requests within the server app, to check if the domain name of the website matches the one within the SSL certificate modify the field below within the configuration file.
 
@@ -92,7 +107,7 @@ To make the clients making API requests within the server app, to check if the d
   "ensure_host_name_and_certificate_domain_name_match": false,
 ```
 
-## Set Hyper Strict Transport Security (HSTS) header expiration date
+## Set Hyper Strict Transport Security (HSTS) header expiration date (appsettings.json / appsettings.Development.json)
 
 To set the expiration date in days of the **HSTS** header modify the field below within the configuration file.
 
@@ -101,7 +116,7 @@ To set the expiration date in days of the **HSTS** header modify the field below
 ```
 
 
-## Set the maximum number of concurrent (simultaneous) client connections
+## Set the maximum number of concurrent (simultaneous) client connections (appsettings.json / appsettings.Development.json)
 
 The default value is **null** and this means that the server will handle an unlimited number of concurrent connections. To set the maximum number of client connections that the server can handle modify the field below within the configuration file.
 
@@ -109,7 +124,7 @@ The default value is **null** and this means that the server will handle an unli
   "max_concurent_connections": null,
 ```
 
-## Set the maximum request buffer size in bytes
+## Set the maximum request buffer size in bytes (appsettings.json / appsettings.Development.json)
 
 The default value is **null** and if the value is either null or less than 10 MB, the value will be 10 MB. To set the maximum request buffer size modify the field below within the configuration file.
 
@@ -118,7 +133,7 @@ The default value is **null** and if the value is either null or less than 10 MB
 ```
 
 
-## Set the maximum response buffer size in bytes
+## Set the maximum response buffer size in bytes (appsettings.json / appsettings.Development.json)
 
 The default value is **null**, which defaults to a value of 64 KB. To set the maximum response buffer size modify the field below within the configuration file.
 
