@@ -1,4 +1,4 @@
-## Enable or disable local storage encryption
+## Enable or disable local storage encryption (appsettings.json / appsettings.Development.json)
 
 To enable/disable the function which allows the server to encrypt sensitive information that will be stored in the user's browser such as session keys, modify the field below accordingly within the server configuration file.
 
@@ -6,23 +6,43 @@ To enable/disable the function which allows the server to encrypt sensitive info
   "use_secure_local_storage": true,
 ```
 
-## Set a custom server IP address and port number
-
-### Allow the server application to use custom IP address and port numbers
-
-To enable/disable the usage of custom IP addresses and port numbers modify the field below accordingly within the server configuration file.
-
-```
-  "use_custom_ip_kestrel_config": false,
-```
+## Set a custom server IP address and allowed hosts
 
 ### Set custom IP addresses and port numbers
 
-To set up custom IP addresses and port numbers modify the fields below accordingly within the server configuration file.
+To set up custom IP addresses and port numbers modify the fields below accordingly within the server configuration file. The ``` Url ``` field must contain the address and port number (if necessary), in the format ```[web_address]:[port]``` **(e.g. https://localhost:8000)**. If the port number is not required, the ``` Url ``` field must be set in the format ```[web_address]``` **(e.g. https://localhost)**.
 
 ```
-  "server_ip_address": "127.0.0.1",
-  "server_port": 8000,
+  "Kestrel": {
+    "Endpoints": {
+      "Address": {
+        "Url": "https://localhost:8000"
+      }
+    }
+  }
+```
+
+### Set the allowed hosts
+
+To set the domains that the server can use as its web address to process requests. For a single address use the value as the origin of the domain. 
+```
+//Domain:https://localhost:8000  
+//Origin:localhost
+
+"AllowedHosts": "localhost"
+``` 
+To set multiple hosts are used, you can set the value the name of the domain origins separated by ```;```, in the format ```[web_address_1][;][web_address_2]```
+
+```
+//Domain 1:https://localhost:8000
+//Domain 2: https://thetaftp.org
+
+  "AllowedHosts": "localhost;thetaftp.org"
+```
+
+The app comes pre-configured to allow the use of any host through the use of the ```*``` symbol.
+```
+  "AllowedHosts": "*"
 ```
 
 ## Set the number of data write operations per second
