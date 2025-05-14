@@ -44,7 +44,7 @@ Afterwards, go in the API section and enable the **Google Secrets API**
 ![Eva_Capture1575661100](https://github.com/user-attachments/assets/80071a1e-caf2-4776-8a81-21fe8e0eb3f7)
 ![Eva_Capture1943723715](https://github.com/user-attachments/assets/9f219699-4e70-46c8-9f37-e774fb9045ec)
 
-# Configure the server configuration file (server_settings.json)
+# Configure the server configuration file (appsettings.json / appsettings.Development.json)
 
 The configurations are loaded into the application at start-up. Any configuration updated or inserted into the configuration file requires the application to be restarted to be processed by the application.
 
