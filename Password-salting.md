@@ -10,7 +10,7 @@ The procedure that must be done by an attacker to gain the original password, is
 
 ![Salt hashing procedure](https://github.com/user-attachments/assets/50e29947-0887-44c4-aa72-a40afc46f195)
 
-# Configure the server configuration file (server_settings.json)
+# Configure the server configuration file (appsettings.json / appsettings.Development.json)
 
 The configurations are loaded into the application at start-up. Any configuration updated or inserted into the configuration file require the application to be restarted to be processed by the application.
 
