@@ -1,12 +1,12 @@
 # Startup
 
-When the application will start for the first time, 3 configuration files will be generated and these are: **server_settings.json**, **certificate_generation.json**, and **encryption_key_generation_file.json**.
+When the application will start for the first time, 3 configuration files will be generated and these are: **appsettings.json**/ **appsettings.Development.json**, **certificate_generation.json**, and **encryption_key_generation_file.json**.
 
 ![File generation](https://github.com/user-attachments/assets/034353a6-4a57-4884-b61e-a0b4c89bbd72)
 
 ## Server configurations file
 
-The server configurations file contains fields that are related to properties that the server application has. These properties include functions such as enabling/disabling **file encryption** or enabling/disabling **Google Cloud Secrets** to store and retrieve database credentials.
+The server configurations file contains fields that are related to properties that the server application has. These properties include functions such as enabling/disabling **file encryption** or enabling/disabling **Google Cloud Secrets** to store and retrieve database credentials. The **appsettings.Development.json** file will be generated and used if the application is running in the **Debug** mode, whereas the **appsettings.json**, ill be generated and used if the application is running in the **Release**/**Production** mode.
 
 ```
 {
