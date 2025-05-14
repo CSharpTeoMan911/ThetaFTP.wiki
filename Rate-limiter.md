@@ -1,8 +1,8 @@
-# Configure the rate limiter
+# Configure the rate limiter (appsettings.json / appsettings.Development.json)
 
 The app's rate limiter, is an IP based limiter, and has the purpose of limiting the amount of requests that the server can process with the purpose of scaling the usage according with the server specifications, as well as protecting the server against DDos attacks.
 
-## Set the server maximum number of requests per minute (appsettings.json / appsettings.Development.json)
+## Set the server maximum number of requests per minute
 
 The server application comes pre-configured by default to accept a maximum number of 10000 requests per minute. You can set the maximum number of requests by modifying the field below.
 
