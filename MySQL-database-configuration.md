@@ -48,7 +48,7 @@ The database file is named **Theta_FTP.sql**, and is included both in the applic
 mysql -u root -p -e "CREATE DATABASE thetadrive;USE thetadrive;SOURCE /etc/database/Theta_FTP.sql;"
 ```
 
-# Configure the server configuration file (server_settings.json)
+# Configure the server configuration file (appsettings.json / appsettings.Development.json)
 
 The configurations are loaded into the application at start-up. Any configuration updated or inserted into the configuration file require the application to be restarted to be processed by the application.
 
